@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia Schwartz - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.4;
+            color: #333;
+            background: white;
+        }
+        
+        .cv-container {
+            max-width: 210mm;
+            height: 297mm;
+            margin: 0 auto;
+            display: flex;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .sidebar {
+            width: 35%;
+            background: #2c3e50;
+            color: white;
+            padding: 30px 25px;
+        }
+        
+        .main-content {
+            width: 65%;
+            padding: 30px 35px;
+            background: white;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .name {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        
+        .title {
+            font-size: 14px;
+            color: #ecf0f1;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            font-size: 12px;
+            line-height: 1.6;
+        }
+        
+        .contact-info div {
+            margin-bottom: 8px;
+        }
+        
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+        
+        .sidebar-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #ecf0f1;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        .skill-item {
+            margin-bottom: 12px;
+        }
+        
+        .skill-name {
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+        
+        .skill-bar {
+            height: 6px;
+            background: #34495e;
+            border-radius: 3px;
+            position: relative;
+        }
+        
+        .skill-fill {
+            height: 100%;
+            background: #3498db;
+            border-radius: 3px;
+            width: 0%; /* To be filled */
+        }
+        
+        .sidebar-list {
+            list-style: none;
+        }
+        
+        .sidebar-list li {
+            font-size: 12px;
+            margin-bottom: 8px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .sidebar-list li:before {
+            content: "•";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+        }
+        
+        .main-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .experience-item {
+            margin-bottom: 20px;
+        }
+        
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        
+        .job-title {
+            font-weight: bold;
+            font-size: 14px;
+            color: #2c3e50;
+        }
+        
+        .job-date {
+            font-size: 12px;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        
+        .company {
+            font-size: 13px;
+            color: #3498db;
+            margin-bottom: 8px;
+        }
+        
+        .job-description {
+            font-size: 11px;
+            line-height: 1.5;
+            color: #555;
+        }
+        
+        .job-description ul {
+            margin-left: 15px;
+        }
+        
+        .job-description li {
+            margin-bottom: 3px;
+        }
+        
+        .education-item {
+            margin-bottom: 15px;
+        }
+        
+        .degree {
+            font-weight: bold;
+            font-size: 13px;
+            color: #2c3e50;
+        }
+        
+        .university {
+            font-size: 12px;
+            color: #3498db;
+            margin-bottom: 5px;
+        }
+        
+        .education-details {
+            font-size: 11px;
+            color: #666;
+        }
+        
+        .achievements-list {
+            font-size: 11px;
+            line-height: 1.5;
+        }
+        
+        .achievements-list li {
+            margin-bottom: 5px;
+        }
+        
+        .quote {
+            font-style: italic;
+            font-size: 12px;
+            color: #7f8c8d;
+            margin-bottom: 25px;
+            text-align: center;
+            padding: 15px;
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+        }
+        
+        @media print {
+            .cv-container {
+                box-shadow: none;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="header">
+                <div class="name">Julia Schwartz</div>
+                <div class="title">[Job Title - To be filled]</div>
+                <div class="contact-info">
+                    <div>📧 julia.schwartz@email.com</div>
+                    <div>📱 [Phone - To be filled]</div>
+                    <div>🏠 [Address - To be filled]</div>
+                    <div>💼 [LinkedIn - To be filled]</div>
+                    <div>🌐 [GitHub - To be filled]</div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Technical Skills</div>
+                <div class="skill-item">
+                    <div class="skill-name">[Skill 1 - To be filled]</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 0%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">[Skill 2 - To be filled]</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 0%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">[Skill 3 - To be filled]</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Languages</div>
+                <ul class="sidebar-list">
+                    <li>English - Native</li>
+                    <li>Spanish - Beginner</li>
+                    <li>French - Beginner</li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Certifications</div>
+                <ul class="sidebar-list">
+                    <li>[Certification 1 - To be filled]</li>
+                    <li>[Certification 2 - To be filled]</li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Hobbies & Interests</div>
+                <ul class="sidebar-list">
+                    <li>[Interest 1 - To be filled]</li>
+                    <li>[Interest 2 - To be filled]</li>
+                    <li>[Interest 3 - To be filled]</li>
+                    <li>[Interest 4 - To be filled]</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="quote">
+                "[Professional summary/objective - To be filled]"
+            </div>
+            
+            <div class="section">
+                <div class="main-title">Education</div>
+                
+                <div class="education-item">
+                    <div class="degree">Bachelor of Science in Psychology</div>
+                    <div class="university">Northeastern University & California Polytechnic State University • 2016-2022</div>
+                    <div class="education-details">
+                        • Completed first two years at Cal Poly San Luis Obispo (2016-2018)<br>
+                        • Completed final two years at Northeastern University, Boston (2018-2022)<br>
+                        • [GPA - if desired] • [Additional details - To be filled]
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="main-title">Professional Experience</div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-title">Team Lead</div>
+                        <div class="job-date">[Start Year] - Present</div>
+                    </div>
+                    <div class="company">Patagonia • [Location]</div>
+                    <div class="job-description">
+                        <ul>
+                            <li>[Responsibility/achievement - To be filled]</li>
+                            <li>[Responsibility/achievement - To be filled]</li>
+                            <li>[Responsibility/achievement - To be filled]</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-title">[Previous Position - To be filled]</div>
+                        <div class="job-date">[Start Year] - [End Year]</div>
+                    </div>
+                    <div class="company">[Previous Company - To be filled] • [Location]</div>
+                    <div class="job-description">
+                        <ul>
+                            <li>[Responsibility/achievement - To be filled]</li>
+                            <li>[Responsibility/achievement - To be filled]</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-title">[Earlier Position - To be filled]</div>
+                        <div class="job-date">[Start Year] - [End Year]</div>
+                    </div>
+                    <div class="company">[Earlier Company - To be filled] • [Location]</div>
+                    <div class="job-description">
+                        <ul>
+                            <li>[Responsibility/achievement - To be filled]</li>
+                            <li>[Responsibility/achievement - To be filled]</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="main-title">Charitable Work</div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-title">[Role - To be filled]</div>
+                        <div class="job-date">[Years]</div>
+                    </div>
+                    <div class="company">[Organization] • [Location]</div>
+                    <div class="job-description">
+                        <ul>
+                            <li>[Activity/achievement - To be filled]</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="main-title">Achievements & Awards</div>
+                <ul class="achievements-list">
+                    <li><strong>Academic:</strong> [Achievement - To be filled]</li>
+                    <li><strong>Professional:</strong> [Achievement - To be filled]</li>
+                    <li><strong>Community:</strong> [Achievement - To be filled]</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <div class="main-title">Projects</div>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-title">[Project Name - To be filled]</div>
+                        <div class="job-date">[Year]</div>
+                    </div>
+                    <div class="job-description">
+                        [Project description - To be filled]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
